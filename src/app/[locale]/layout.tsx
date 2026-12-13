@@ -10,6 +10,7 @@ import { notFound } from "next/navigation";
 import { siteConfig } from "@/config/site";
 import { isLocale, languageAlternates, localeMeta, locales } from "@/i18n/config";
 import { getDictionary } from "@/i18n";
+import { ChatAssistant } from "@/components/chat/ChatAssistant";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { MotionProvider } from "@/components/providers/MotionProvider";
@@ -101,6 +102,7 @@ export default async function LocaleLayout(props: LayoutProps<"/[locale]">) {
             {props.children}
           </main>
           <Footer dict={dict} />
+          <ChatAssistant locale={locale} t={dict.chat} />
         </MotionProvider>
       </body>
     </html>

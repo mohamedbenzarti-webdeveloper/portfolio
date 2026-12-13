@@ -26,7 +26,7 @@ export default async function HomePage(props: PageProps<"/[locale]">) {
     jobTitle: dict.site.role,
     url: `${siteConfig.url}/${locale}`,
     address: { "@type": "PostalAddress", addressCountry: "TN" },
-    knowsAbout: ["Web Development", "React", "Next.js", "TypeScript", "Node.js", "IoT", "E-commerce"],
+    knowsAbout: ["Web Development", "React", "Next.js", "TypeScript", "Node.js", "IoT", "E-Business", "E-commerce"],
     ...(sameAs.length > 0 ? { sameAs } : {}),
   };
 

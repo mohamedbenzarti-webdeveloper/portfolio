@@ -106,11 +106,11 @@ export const projects: Project[] = [
     text: {
       en: {
         title: "IoT Device Monitoring",
-        category: "Mobile Development / IoT",
+        category: "Mobile Development / IoT · PFE internship",
         summary:
           "A mobile application to monitor connected devices, manage objects, visualize their location and receive alerts.",
         description:
-          "A mobile application designed to monitor connected devices, manage objects, visualize location information, and receive alerts.",
+          "Built as my final-year internship project (PFE). A mobile application designed to monitor connected devices, manage objects, visualize location information, and receive alerts.",
         highlights: [
           "Device monitoring",
           "Object management",
@@ -120,11 +120,11 @@ export const projects: Project[] = [
       },
       fr: {
         title: "Surveillance d’objets connectés",
-        category: "Développement mobile / IoT",
+        category: "Développement mobile / IoT · Stage PFE",
         summary:
           "Une application mobile pour surveiller des objets connectés, gérer les appareils, visualiser leur position et recevoir des alertes.",
         description:
-          "Une application mobile conçue pour surveiller des objets connectés, gérer les appareils, visualiser les informations de localisation et recevoir des alertes.",
+          "Réalisé dans le cadre de mon stage de fin d’études (PFE). Une application mobile conçue pour surveiller des objets connectés, gérer les appareils, visualiser les informations de localisation et recevoir des alertes.",
         highlights: [
           "Surveillance des appareils",
           "Gestion des objets",
@@ -134,11 +134,11 @@ export const projects: Project[] = [
       },
       ar: {
         title: "مراقبة أجهزة إنترنت الأشياء",
-        category: "تطوير تطبيقات الهاتف / إنترنت الأشياء",
+        category: "تطوير تطبيقات الهاتف / إنترنت الأشياء · تربص ختم الدروس",
         summary:
           "تطبيق هاتف لمراقبة الأجهزة المتصلة، وإدارة الأجهزة، وعرض مواقعها، وتلقّي التنبيهات.",
         description:
-          "تطبيق هاتف مصمَّم لمراقبة الأجهزة المتصلة، وإدارة الأجهزة، وعرض معلومات الموقع، وتلقّي التنبيهات.",
+          "أُنجز في إطار تربص ختم الدروس (PFE). تطبيق هاتف مصمَّم لمراقبة الأجهزة المتصلة، وإدارة الأجهزة، وعرض معلومات الموقع، وتلقّي التنبيهات.",
         highlights: ["مراقبة الأجهزة", "إدارة الأجهزة", "عرض الموقع على الخريطة", "نظام التنبيهات"],
       },
     },

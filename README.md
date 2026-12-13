@@ -27,7 +27,17 @@ npm run typecheck
    - Messages are validated server-side, then emailed to you by Formspree; replying answers the visitor directly.
    - In development without the variable, messages are printed to the terminal.
    - In production without it, the form shows a clear error asking visitors to use email instead.
-3. **Project links:** add `links.live` / `links.github` in [`src/data/projects.ts`](src/data/projects.ts).
+3. **AI assistant (Google Gemini, free tier):**
+   1. Create an API key at [aistudio.google.com/apikey](https://aistudio.google.com/apikey) (no billing account needed).
+   2. Add `GEMINI_API_KEY` and `GEMINI_MODEL` to `.env.local` and to Vercel (see [`.env.example`](.env.example)).
+      Check that the model is on the free tier and see its quotas at [aistudio.google.com/rate-limit](https://aistudio.google.com/rate-limit).
+   3. Recommended: connect a free Upstash Redis database (Vercel → Storage / Marketplace → Upstash) so rate limits are shared
+      across serverless instances (`UPSTASH_REDIS_REST_URL` / `UPSTASH_REDIS_REST_TOKEN`, or the `KV_REST_API_*` pair).
+   - The assistant only knows what the portfolio shows: it is generated from `src/data/*` and the English dictionary.
+     Facts that aren't on the site (PFE availability, spoken languages) go in [`src/data/assistant.ts`](src/data/assistant.ts).
+   - Limits: 500 characters per question, last 10 messages as context, 6 questions/minute and 40/day per visitor,
+     200/day for the whole site (`CHAT_DAILY_LIMIT`).
+4. **Project links:** add `links.live` / `links.github` in [`src/data/projects.ts`](src/data/projects.ts).
    The GitHub and Live buttons only appear when a URL is set.
 
 ## Editing content
@@ -38,6 +48,7 @@ npm run typecheck
 | Projects (and the template for project 03) | `src/data/projects.ts` |
 | Skills and experience levels | `src/data/skills.ts` |
 | About strengths, services, education timeline | `src/data/content.ts` |
+| Extra facts for the AI assistant | `src/data/assistant.ts` |
 
 ### Adding a project
 
