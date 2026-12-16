@@ -8,7 +8,7 @@ const en = {
   meta: {
     title: "Mohamed Benzarti · Software Engineer / Web Developer",
     description:
-      "Mohamed Benzarti is a Tunisian software engineering graduate and web developer building modern, accessible web experiences with React, Next.js and TypeScript.",
+      "Mohamed Benzarti is a Tunisian Computer Systems Engineering graduate and web developer building modern, accessible web experiences with React, Next.js and TypeScript.",
   },
   site: {
     role: "Software Engineer / Web Developer",
@@ -38,7 +38,7 @@ const en = {
     badge: "Open to opportunities",
     line1: "Building digital _experiences._",
     line2: "Turning ideas into _reality._",
-    text: "I’m a software engineering graduate passionate about modern web development, building useful products, and solving real-world problems through technology.",
+    text: "I’m a Computer Systems Engineering graduate passionate about modern web development, building useful products, and solving real-world problems through technology.",
     ctaWork: "Explore My Work",
     ctaContact: "Let’s Connect",
     basedIn: "Based in",
@@ -51,10 +51,10 @@ const en = {
     label: "About",
     title:
       "I build for the web with an engineer’s foundation and a _product_ mindset, focused on work that is clean, useful and made to last.",
-    p1: "My background is in **Software Engineering and Computer Systems**, with a Bachelor’s specialization in **IoT**: hardware, networks and the software that connects them.",
+    p1: "I hold a Bachelor’s degree in **Computer Systems Engineering**, specialized in **IoT**: hardware, networks and the software that connects them.",
     p2: "Today I’m pursuing a **Master’s in E-Business** while focusing on modern web development with React, Next.js, TypeScript and Node.js, learning by building real products.",
     facts: [
-      { label: "Background", value: "Software Engineering / Computer Systems" },
+      { label: "Background", value: "Computer Systems Engineering" },
       { label: "Bachelor’s", value: "Specialization in IoT" },
       { label: "Currently", value: "Master’s in E-Business" },
       { label: "Focus", value: "Frontend & full-stack web" },
@@ -63,7 +63,7 @@ const en = {
     strengths: [
       {
         title: "Technical foundation",
-        text: "A Computer Systems degree specialized in IoT: networks, embedded systems and the software that ties them together.",
+        text: "A Computer Systems Engineering degree specialized in IoT: networks, embedded systems and the software that ties them together.",
       },
       {
         title: "Web development",
@@ -176,7 +176,7 @@ const en = {
       {
         phase: "Foundation",
         title: "Bachelor’s degree",
-        detail: "Computer Systems · IoT specialization",
+        detail: "Computer Systems Engineering · IoT specialization",
         text: "Hardware, networks, embedded systems and software fundamentals: how connected systems are designed end to end. Completed with a final-year internship (PFE): an IoT device monitoring mobile app built with Flutter and PHP.",
       },
       {

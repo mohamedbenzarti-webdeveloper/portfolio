@@ -4,7 +4,7 @@ const fr: Dictionary = {
   meta: {
     title: "Mohamed Benzarti · Ingénieur logiciel / Développeur web",
     description:
-      "Mohamed Benzarti est un ingénieur logiciel diplômé et développeur web tunisien qui conçoit des expériences web modernes et accessibles avec React, Next.js et TypeScript.",
+      "Mohamed Benzarti est un développeur web tunisien, diplômé en ingénierie des systèmes informatiques, qui conçoit des expériences web modernes et accessibles avec React, Next.js et TypeScript.",
   },
   site: {
     role: "Ingénieur logiciel / Développeur web",
@@ -34,7 +34,7 @@ const fr: Dictionary = {
     badge: "Ouvert aux opportunités",
     line1: "Concevoir des _expériences_ numériques.",
     line2: "Donner vie aux _idées._",
-    text: "Ingénieur logiciel diplômé, passionné par le développement web moderne, la création de produits utiles et la résolution de problèmes concrets grâce à la technologie.",
+    text: "Diplômé en ingénierie des systèmes informatiques, passionné par le développement web moderne, la création de produits utiles et la résolution de problèmes concrets grâce à la technologie.",
     ctaWork: "Découvrir mes projets",
     ctaContact: "Me contacter",
     basedIn: "Basé en",
@@ -47,10 +47,10 @@ const fr: Dictionary = {
     label: "À propos",
     title:
       "Je développe pour le web avec des bases d’ingénieur et un état d’esprit _produit_ : un travail propre, utile et conçu pour durer.",
-    p1: "J’ai une formation en **génie logiciel et systèmes informatiques**, avec une licence spécialisée en **IoT** : matériel, réseaux et logiciels qui les relient.",
+    p1: "Je suis titulaire d’une licence en **ingénierie des systèmes informatiques**, spécialisée en **IoT** : matériel, réseaux et logiciels qui les relient.",
     p2: "Je prépare aujourd’hui un **mastère en E-Business** tout en me concentrant sur le développement web moderne avec React, Next.js, TypeScript et Node.js, en apprenant par la pratique sur de vrais projets.",
     facts: [
-      { label: "Formation", value: "Génie logiciel / Systèmes informatiques" },
+      { label: "Formation", value: "Ingénierie des systèmes informatiques" },
       { label: "Licence", value: "Spécialisation IoT" },
       { label: "Actuellement", value: "Mastère en E-Business" },
       { label: "Domaine", value: "Web frontend & full-stack" },
@@ -59,7 +59,7 @@ const fr: Dictionary = {
     strengths: [
       {
         title: "Bases techniques solides",
-        text: "Un diplôme en systèmes informatiques spécialisé IoT : réseaux, systèmes embarqués et logiciels qui les relient.",
+        text: "Un diplôme en ingénierie des systèmes informatiques, spécialisé IoT : réseaux, systèmes embarqués et logiciels qui les relient.",
       },
       {
         title: "Développement web",
@@ -172,7 +172,7 @@ const fr: Dictionary = {
       {
         phase: "Fondations",
         title: "Licence",
-        detail: "Systèmes informatiques · Spécialisation IoT",
+        detail: "Ingénierie des systèmes informatiques · Spécialisation IoT",
         text: "Matériel, réseaux, systèmes embarqués et fondamentaux du logiciel : comment concevoir des systèmes connectés de bout en bout. Conclue par un stage de fin d’études (PFE) : une application mobile de surveillance d’objets connectés, développée avec Flutter et PHP.",
       },
       {
