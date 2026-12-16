@@ -2,12 +2,12 @@ import type { Dictionary } from "./en";
 
 const fr: Dictionary = {
   meta: {
-    title: "Mohamed Benzarti · Ingénieur logiciel / Développeur web",
+    title: "Mohamed Benzarti · Développeur web / logiciel",
     description:
       "Mohamed Benzarti est un développeur web tunisien, diplômé en ingénierie des systèmes informatiques, qui conçoit des expériences web modernes et accessibles avec React, Next.js et TypeScript.",
   },
   site: {
-    role: "Ingénieur logiciel / Développeur web",
+    role: "Développeur web / logiciel",
     location: "Tunisie",
   },
   nav: {

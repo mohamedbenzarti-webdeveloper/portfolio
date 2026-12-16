@@ -6,12 +6,12 @@
  */
 const en = {
   meta: {
-    title: "Mohamed Benzarti · Software Engineer / Web Developer",
+    title: "Mohamed Benzarti · Web / Software Developer",
     description:
       "Mohamed Benzarti is a Tunisian Computer Systems Engineering graduate and web developer building modern, accessible web experiences with React, Next.js and TypeScript.",
   },
   site: {
-    role: "Software Engineer / Web Developer",
+    role: "Web / Software Developer",
     location: "Tunisia",
   },
   nav: {

@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 import { siteConfig } from "@/config/site";
 
-export const alt = `${siteConfig.name}, Software Engineer / Web Developer`;
+export const alt = `${siteConfig.name}, Web / Software Developer`;
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -31,7 +31,7 @@ export default function OpengraphImage() {
         <div style={{ display: "flex", flexDirection: "column" }}>
           <div style={{ fontSize: 92, fontWeight: 700, letterSpacing: -4, lineHeight: 1 }}>{siteConfig.name}</div>
           <div style={{ marginTop: 24, fontSize: 36, color: "#a1a1aa" }}>
-            {"Software Engineer / Web Developer · Tunisia"}
+            {"Web / Software Developer · Tunisia"}
           </div>
         </div>
         <div
